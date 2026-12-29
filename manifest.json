@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "version": "2026-12-29.1",
+ "notes": "해피서버 한글 패치 1차 (2026-12-29)",
+ "files": [
+  {
+   "path": "nps64.dll",
+   "size": 400384,
+   "sha256": "00cab9964b4d541fafa2a2ab3d0a316cc8213946b25194d23b7b70a1f66de015",
+   "asset": "01_nps64.zip",
+   "zip_size": 400500,
+   "zip_sha256": "64396b5b3aa6dcca29a955f3a5e994594438ba2c4bb28f8729750b6bbaa790ad",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/01_nps64.zip"
+  },
+  {
+   "path": "Data/String/String_000.wz",
+   "size": 17861766,
+   "sha256": "d9272e079fd70c4fbc2c8289c11f80b35661ede8924ee6791a6a2f61fef7362a",
+   "asset": "02_String_000.zip",
+   "zip_size": 17861914,
+   "zip_sha256": "33d9c4526cb76ee48c3bc96a36c4938a45f71b07ab7359d5d8380f007c779242",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/02_String_000.zip"
+  },
+  {
+   "path": "Data/String/B/String_000.wz",
+   "size": 17870600,
+   "sha256": "e87d2e132cb91f47cdaba3688365b79bf6099aed7f59c62077da26c342f06db7",
+   "asset": "03_B_String_000.zip",
+   "zip_size": 17870752,
+   "zip_sha256": "3d5a14d1c52ebee2c4e611487a39988c9f0319d212c5d268a0f32d83f6736aca",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/03_B_String_000.zip"
+  },
+  {
+   "path": "Data/String/B/String_000-1.wz",
+   "size": 17885230,
+   "sha256": "c4f90e31a45af2d5e98f4be76e8d51f3da476c3f5268397652f4fc62d57d5c26",
+   "asset": "04_B_String_000-1.zip",
+   "zip_size": 17885386,
+   "zip_sha256": "af9b28d13f8eb11b11a57df75f7d4a92406fdae8c5ab060960cc736628a0d58d",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/04_B_String_000-1.zip"
+  },
+  {
+   "path": "Data/Etc/Etc_000.wz",
+   "size": 42099279,
+   "sha256": "c6dc58c3185d918118e6575a0ed661c3ab100c0c7394121b59141a3f1fea5a81",
+   "asset": "05_Etc_000.zip",
+   "zip_size": 42099415,
+   "zip_sha256": "f78d2419a0ae9da91458cf7376cfeb9b058f691c7565b68d2daa880a696a8c87",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/05_Etc_000.zip"
+  },
+  {
+   "path": "Data/Effect/Effect_000.wz",
+   "size": 29389484,
+   "sha256": "6aef023909c2ad1c9ed3a642cf1ee8686e3d9ac62aed7c2c4c5848df48c7a27e",
+   "asset": "06_Effect_000.zip",
+   "zip_size": 29389632,
+   "zip_sha256": "85c3b4e3f67b2942f4aac18c1ed1e3e7cf874b14e67a333a9d9d8c371c057719",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/06_Effect_000.zip"
+  },
+  {
+   "path": "Data/Mob/Mob_000.wz",
+   "size": 58286741,
+   "sha256": "1bfe20b5b148c581e88c05db044557714a2c01cfad897ed9aeb0b72f66450609",
+   "asset": "07_Mob_000.zip",
+   "zip_size": 58286877,
+   "zip_sha256": "3dea06cbe6500f3976aa6bb33bcd40e4a011ab674d13553f4eebb4bcf8c92d5f",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/07_Mob_000.zip"
+  },
+  {
+   "path": "Data/Item/Item_000.wz",
+   "size": 742741,
+   "sha256": "b3ca642ab9ddfb8678866a73203606e49bd5e12fdb48060bffa78907c4e3398c",
+   "asset": "08_Item_000.zip",
+   "zip_size": 742881,
+   "zip_sha256": "a73393c75d4725c4d1dfedccfccf70140d5e33a6a1057bd3bdc90246c6e19b91",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/08_Item_000.zip"
+  },
+  {
+   "path": "Data/UI/UI_000.wz",
+   "size": 19924185,
+   "sha256": "a1b496b7d9d96b81c2c0131a9243dfe27c1003f3fe704fa9e92f85e84d1b566c",
+   "asset": "09_UI_000.zip",
+   "zip_size": 19924317,
+   "zip_sha256": "d226f4e7b951de731724fd5e0190b9fed3126545c9a7c0e36481317b7e0e0b8d",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/09_UI_000.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_000.wz",
+   "size": 76883736,
+   "sha256": "42c101e6b770114bb8856f1fb93c22b5f01c9d3de9dfb794576f6dde00c67d3e",
+   "asset": "10_Canvas_000.zip",
+   "zip_size": 76883894,
+   "zip_sha256": "505557c7a863f3ea7af597903df8a90ebd3bc00cb3f3a32412805c09670aa441",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/10_Canvas_000.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_001.wz",
+   "size": 100744487,
+   "sha256": "5770af4631cada80909b6ca90033019a72a51a22d7bf6464c5f56de5bd1e1bf8",
+   "asset": "11_Canvas_001.zip",
+   "zip_size": 100744645,
+   "zip_sha256": "61fdae86a02a1c9d178577a5672d34223c4e3b8d0c9ad71f1d70be73eb9e8cba",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/11_Canvas_001.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_002.wz",
+   "size": 89556122,
+   "sha256": "f51ddcb39a9648275e808c7818c6927ef069c3b09493d01eb769263e302102ad",
+   "asset": "12_Canvas_002.zip",
+   "zip_size": 89556280,
+   "zip_sha256": "907953b03d378cbb483a839d0a0d42ba5059ccfc1e6ba93b67d8fe737ec84388",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/12_Canvas_002.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_005.wz",
+   "size": 100173377,
+   "sha256": "1d0652132f2b964a7707efd4dfa2ace82c81c6ddf986e64e7add36be99a5aa19",
+   "asset": "13_Canvas_005.zip",
+   "zip_size": 100173535,
+   "zip_sha256": "a8a7d6b5aea4ea36e478707bc46bd779e4e5f0ff119a104fb31170b793e48a9f",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/13_Canvas_005.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_006.wz",
+   "size": 103250948,
+   "sha256": "817487789130421b64a7b0464dfe798cec94ab53ea0452a766b1e06da5220ed0",
+   "asset": "14_Canvas_006.zip",
+   "zip_size": 103251106,
+   "zip_sha256": "98f7ca8f160d2ae63aa6280eed449d51c4e3f32b4c2310c8fb6031fa312fe6d8",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/14_Canvas_006.zip"
+  },
+  {
+   "path": "Data/UI/_Canvas/_Canvas_009.wz",
+   "size": 70270229,
+   "sha256": "0a2e0e62a9909c130f3c5cab90398190de2e7ea042b8dd53b24440ed2cf7bdbc",
+   "asset": "15_Canvas_009.zip",
+   "zip_size": 70270387,
+   "zip_sha256": "1e93a96c5bfb4d2adb29f9c7750b957724f4692697100ce764874ff49c82d8f9",
+   "url": "https://github.com/BusanTree/happy-kms391-updates/releases/download/v1.0/15_Canvas_009.zip"
+  }
+ ]
+}
